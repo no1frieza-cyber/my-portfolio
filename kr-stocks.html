@@ -21,7 +21,7 @@
   .chart-title { font-size: 16px; font-weight: 700; margin: 0; }
   .reset-btn { border: 1px solid #cbd5e1; background: #f8fafc; color: #334155; padding: 5px 11px; border-radius: 8px; font-size: 12.5px; font-weight: 600; cursor: pointer; display: none; }
   .reset-btn.show { display: inline-block; }
-  .bar-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 10px 18px; }
+  .bar-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px 18px; }
   .bar-row { background: transparent; border: 1px solid transparent; border-radius: 10px; padding: 6px 8px; text-align: left; cursor: pointer; width: 100%; transition: all 0.15s; }
   .bar-row:hover { background: #f8fafc; border-color: #cbd5e1; }
   .bar-row.selected { background: #eff6ff; border-color: #2563eb; }
@@ -57,7 +57,7 @@
 
     <section class="card">
       <h1>🇰🇷 국내 주식 종목 분석</h1>
-      <div class="meta">총 <strong>83개</strong> 종목 · 최근 업데이트: 2026-12-04 21:35 · 열 제목을 클릭하면 정렬되며, 아래 테마 막대를 클릭하면 해당 테마만 필터링됩니다.</div>
+      <div class="meta">총 <strong>83개</strong> 종목 · 최근 업데이트: 2026-12-04 21:51 · 열 제목을 클릭하면 정렬되며, 아래 테마 막대를 클릭하면 해당 테마만 필터링됩니다.</div>
     </section>
 
     <section class="card">
@@ -67,9 +67,9 @@
       </div>
       <div class="bar-list">
         
-            <button type="button" class="bar-row" data-theme="바이오·의료기기" title="클릭하면 '바이오·의료기기' 테마만 필터링">
+            <button type="button" class="bar-row" data-theme="바이오·헬스케어" title="클릭하면 '바이오·헬스케어' 테마만 필터링">
               <div class="bar-meta">
-                <span class="bar-name">바이오·의료기기</span>
+                <span class="bar-name">바이오·헬스케어</span>
                 <span class="bar-val">12개 (14.5%)</span>
               </div>
               <div class="bar-track">
@@ -77,9 +77,9 @@
               </div>
             </button>
             
-            <button type="button" class="bar-row" data-theme="B2B·자동화·물류" title="클릭하면 'B2B·자동화·물류' 테마만 필터링">
+            <button type="button" class="bar-row" data-theme="금융·지주사" title="클릭하면 '금융·지주사' 테마만 필터링">
               <div class="bar-meta">
-                <span class="bar-name">B2B·자동화·물류</span>
+                <span class="bar-name">금융·지주사</span>
                 <span class="bar-val">10개 (12.0%)</span>
               </div>
               <div class="bar-track">
@@ -87,13 +87,33 @@
               </div>
             </button>
             
-            <button type="button" class="bar-row" data-theme="유통·식음료" title="클릭하면 '유통·식음료' 테마만 필터링">
+            <button type="button" class="bar-row" data-theme="IT·소프트웨어" title="클릭하면 'IT·소프트웨어' 테마만 필터링">
               <div class="bar-meta">
-                <span class="bar-name">유통·식음료</span>
-                <span class="bar-val">10개 (12.0%)</span>
+                <span class="bar-name">IT·소프트웨어</span>
+                <span class="bar-val">9개 (10.8%)</span>
               </div>
               <div class="bar-track">
-                <div class="bar-fill" style="width:12.0%; background:#7c3aed;"></div>
+                <div class="bar-fill" style="width:10.8%; background:#7c3aed;"></div>
+              </div>
+            </button>
+            
+            <button type="button" class="bar-row" data-theme="소재·에너지" title="클릭하면 '소재·에너지' 테마만 필터링">
+              <div class="bar-meta">
+                <span class="bar-name">소재·에너지</span>
+                <span class="bar-val">9개 (10.8%)</span>
+              </div>
+              <div class="bar-track">
+                <div class="bar-fill" style="width:10.8%; background:#ea580c;"></div>
+              </div>
+            </button>
+            
+            <button type="button" class="bar-row" data-theme="화장품·K뷰티" title="클릭하면 '화장품·K뷰티' 테마만 필터링">
+              <div class="bar-meta">
+                <span class="bar-name">화장품·K뷰티</span>
+                <span class="bar-val">9개 (10.8%)</span>
+              </div>
+              <div class="bar-track">
+                <div class="bar-fill" style="width:10.8%; background:#0891b2;"></div>
               </div>
             </button>
             
@@ -103,217 +123,47 @@
                 <span class="bar-val">7개 (8.4%)</span>
               </div>
               <div class="bar-track">
-                <div class="bar-fill" style="width:8.4%; background:#ea580c;"></div>
+                <div class="bar-fill" style="width:8.4%; background:#db2777;"></div>
               </div>
             </button>
             
-            <button type="button" class="bar-row" data-theme="핀테크·게임" title="클릭하면 '핀테크·게임' 테마만 필터링">
+            <button type="button" class="bar-row" data-theme="엔터·콘텐츠" title="클릭하면 '엔터·콘텐츠' 테마만 필터링">
               <div class="bar-meta">
-                <span class="bar-name">핀테크·게임</span>
-                <span class="bar-val">6개 (7.2%)</span>
+                <span class="bar-name">엔터·콘텐츠</span>
+                <span class="bar-val">7개 (8.4%)</span>
               </div>
               <div class="bar-track">
-                <div class="bar-fill" style="width:7.2%; background:#0891b2;"></div>
+                <div class="bar-fill" style="width:8.4%; background:#ca8a04;"></div>
               </div>
             </button>
             
-            <button type="button" class="bar-row" data-theme="빅테크 AI·SW" title="클릭하면 '빅테크 AI·SW' 테마만 필터링">
+            <button type="button" class="bar-row" data-theme="항공·물류" title="클릭하면 '항공·물류' 테마만 필터링">
               <div class="bar-meta">
-                <span class="bar-name">빅테크 AI·SW</span>
+                <span class="bar-name">항공·물류</span>
+                <span class="bar-val">7개 (8.4%)</span>
+              </div>
+              <div class="bar-track">
+                <div class="bar-fill" style="width:8.4%; background:#475569;"></div>
+              </div>
+            </button>
+            
+            <button type="button" class="bar-row" data-theme="식음료·유통" title="클릭하면 '식음료·유통' 테마만 필터링">
+              <div class="bar-meta">
+                <span class="bar-name">식음료·유통</span>
                 <span class="bar-val">5개 (6.0%)</span>
               </div>
               <div class="bar-track">
-                <div class="bar-fill" style="width:6.0%; background:#db2777;"></div>
+                <div class="bar-fill" style="width:6.0%; background:#4f46e5;"></div>
               </div>
             </button>
             
-            <button type="button" class="bar-row" data-theme="금융·보험" title="클릭하면 '금융·보험' 테마만 필터링">
+            <button type="button" class="bar-row" data-theme="기타" title="클릭하면 '기타' 테마만 필터링">
               <div class="bar-meta">
-                <span class="bar-name">금융·보험</span>
-                <span class="bar-val">3개 (3.6%)</span>
+                <span class="bar-name">기타</span>
+                <span class="bar-val">8개 (9.6%)</span>
               </div>
               <div class="bar-track">
-                <div class="bar-fill" style="width:3.6%; background:#ca8a04;"></div>
-              </div>
-            </button>
-            
-            <button type="button" class="bar-row" data-theme="유통·식음료·화장품" title="클릭하면 '유통·식음료·화장품' 테마만 필터링">
-              <div class="bar-meta">
-                <span class="bar-name">유통·식음료·화장품</span>
-                <span class="bar-val">3개 (3.6%)</span>
-              </div>
-              <div class="bar-track">
-                <div class="bar-fill" style="width:3.6%; background:#475569;"></div>
-              </div>
-            </button>
-            
-            <button type="button" class="bar-row" data-theme="여행·숙박" title="클릭하면 '여행·숙박' 테마만 필터링">
-              <div class="bar-meta">
-                <span class="bar-name">여행·숙박</span>
-                <span class="bar-val">3개 (3.6%)</span>
-              </div>
-              <div class="bar-track">
-                <div class="bar-fill" style="width:3.6%; background:#2563eb;"></div>
-              </div>
-            </button>
-            
-            <button type="button" class="bar-row" data-theme="항공·물류·운송" title="클릭하면 '항공·물류·운송' 테마만 필터링">
-              <div class="bar-meta">
-                <span class="bar-name">항공·물류·운송</span>
-                <span class="bar-val">3개 (3.6%)</span>
-              </div>
-              <div class="bar-track">
-                <div class="bar-fill" style="width:3.6%; background:#059669;"></div>
-              </div>
-            </button>
-            
-            <button type="button" class="bar-row" data-theme="여행·레저·미디어" title="클릭하면 '여행·레저·미디어' 테마만 필터링">
-              <div class="bar-meta">
-                <span class="bar-name">여행·레저·미디어</span>
-                <span class="bar-val">2개 (2.4%)</span>
-              </div>
-              <div class="bar-track">
-                <div class="bar-fill" style="width:2.4%; background:#7c3aed;"></div>
-              </div>
-            </button>
-            
-            <button type="button" class="bar-row" data-theme="해운·물류" title="클릭하면 '해운·물류' 테마만 필터링">
-              <div class="bar-meta">
-                <span class="bar-name">해운·물류</span>
-                <span class="bar-val">2개 (2.4%)</span>
-              </div>
-              <div class="bar-track">
-                <div class="bar-fill" style="width:2.4%; background:#ea580c;"></div>
-              </div>
-            </button>
-            
-            <button type="button" class="bar-row" data-theme="화장품·유통" title="클릭하면 '화장품·유통' 테마만 필터링">
-              <div class="bar-meta">
-                <span class="bar-name">화장품·유통</span>
-                <span class="bar-val">2개 (2.4%)</span>
-              </div>
-              <div class="bar-track">
-                <div class="bar-fill" style="width:2.4%; background:#0891b2;"></div>
-              </div>
-            </button>
-            
-            <button type="button" class="bar-row" data-theme="철강·소재" title="클릭하면 '철강·소재' 테마만 필터링">
-              <div class="bar-meta">
-                <span class="bar-name">철강·소재</span>
-                <span class="bar-val">2개 (2.4%)</span>
-              </div>
-              <div class="bar-track">
-                <div class="bar-fill" style="width:2.4%; background:#db2777;"></div>
-              </div>
-            </button>
-            
-            <button type="button" class="bar-row" data-theme="사이버보안" title="클릭하면 '사이버보안' 테마만 필터링">
-              <div class="bar-meta">
-                <span class="bar-name">사이버보안</span>
-                <span class="bar-val">2개 (2.4%)</span>
-              </div>
-              <div class="bar-track">
-                <div class="bar-fill" style="width:2.4%; background:#ca8a04;"></div>
-              </div>
-            </button>
-            
-            <button type="button" class="bar-row" data-theme="클라우드·IT서비스" title="클릭하면 '클라우드·IT서비스' 테마만 필터링">
-              <div class="bar-meta">
-                <span class="bar-name">클라우드·IT서비스</span>
-                <span class="bar-val">2개 (2.4%)</span>
-              </div>
-              <div class="bar-track">
-                <div class="bar-fill" style="width:2.4%; background:#475569;"></div>
-              </div>
-            </button>
-            
-            <button type="button" class="bar-row" data-theme="여행·레저·물류" title="클릭하면 '여행·레저·물류' 테마만 필터링">
-              <div class="bar-meta">
-                <span class="bar-name">여행·레저·물류</span>
-                <span class="bar-val">1개 (1.2%)</span>
-              </div>
-              <div class="bar-track">
-                <div class="bar-fill" style="width:1.2%; background:#2563eb;"></div>
-              </div>
-            </button>
-            
-            <button type="button" class="bar-row" data-theme="지주사·그린케미칼" title="클릭하면 '지주사·그린케미칼' 테마만 필터링">
-              <div class="bar-meta">
-                <span class="bar-name">지주사·그린케미칼</span>
-                <span class="bar-val">1개 (1.2%)</span>
-              </div>
-              <div class="bar-track">
-                <div class="bar-fill" style="width:1.2%; background:#059669;"></div>
-              </div>
-            </button>
-            
-            <button type="button" class="bar-row" data-theme="바이오·화학" title="클릭하면 '바이오·화학' 테마만 필터링">
-              <div class="bar-meta">
-                <span class="bar-name">바이오·화학</span>
-                <span class="bar-val">1개 (1.2%)</span>
-              </div>
-              <div class="bar-track">
-                <div class="bar-fill" style="width:1.2%; background:#7c3aed;"></div>
-              </div>
-            </button>
-            
-            <button type="button" class="bar-row" data-theme="디지털미디어·광고" title="클릭하면 '디지털미디어·광고' 테마만 필터링">
-              <div class="bar-meta">
-                <span class="bar-name">디지털미디어·광고</span>
-                <span class="bar-val">1개 (1.2%)</span>
-              </div>
-              <div class="bar-track">
-                <div class="bar-fill" style="width:1.2%; background:#ea580c;"></div>
-              </div>
-            </button>
-            
-            <button type="button" class="bar-row" data-theme="B2B·보안·자동화" title="클릭하면 'B2B·보안·자동화' 테마만 필터링">
-              <div class="bar-meta">
-                <span class="bar-name">B2B·보안·자동화</span>
-                <span class="bar-val">1개 (1.2%)</span>
-              </div>
-              <div class="bar-track">
-                <div class="bar-fill" style="width:1.2%; background:#0891b2;"></div>
-              </div>
-            </button>
-            
-            <button type="button" class="bar-row" data-theme="금융·지주" title="클릭하면 '금융·지주' 테마만 필터링">
-              <div class="bar-meta">
-                <span class="bar-name">금융·지주</span>
-                <span class="bar-val">1개 (1.2%)</span>
-              </div>
-              <div class="bar-track">
-                <div class="bar-fill" style="width:1.2%; background:#db2777;"></div>
-              </div>
-            </button>
-            
-            <button type="button" class="bar-row" data-theme="자동차·부품" title="클릭하면 '자동차·부품' 테마만 필터링">
-              <div class="bar-meta">
-                <span class="bar-name">자동차·부품</span>
-                <span class="bar-val">1개 (1.2%)</span>
-              </div>
-              <div class="bar-track">
-                <div class="bar-fill" style="width:1.2%; background:#ca8a04;"></div>
-              </div>
-            </button>
-            
-            <button type="button" class="bar-row" data-theme="화학·소재" title="클릭하면 '화학·소재' 테마만 필터링">
-              <div class="bar-meta">
-                <span class="bar-name">화학·소재</span>
-                <span class="bar-val">1개 (1.2%)</span>
-              </div>
-              <div class="bar-track">
-                <div class="bar-fill" style="width:1.2%; background:#475569;"></div>
-              </div>
-            </button>
-            
-            <button type="button" class="bar-row" data-theme="제지·포장" title="클릭하면 '제지·포장' 테마만 필터링">
-              <div class="bar-meta">
-                <span class="bar-name">제지·포장</span>
-                <span class="bar-val">1개 (1.2%)</span>
-              </div>
-              <div class="bar-track">
-                <div class="bar-fill" style="width:1.2%; background:#2563eb;"></div>
+                <div class="bar-fill" style="width:9.6%; background:#64748b;"></div>
               </div>
             </button>
             
@@ -335,751 +185,751 @@
           </thead>
           <tbody>
             
-            <tr data-theme="바이오·의료기기">
-              <td class="rank" data-sort="12">12위</td>
+            <tr data-theme="바이오·헬스케어">
+              <td class="rank" data-sort="16">16위</td>
               <td class="name">셀트리온</td>
-              <td class="mcap">39.5조원</td>
+              <td class="mcap">38.5조원</td>
               <td><span class="badge">헬스케어</span></td>
-              <td class="theme">바이오시밀러 및 신약</td>
-              <td class="catalyst">후속 바이오시밀러 제품군의 미국 및 유럽 허가·판매 확대, 신제품 &#x27;짐펜트라&#x27;의 북미 시장 안착</td>
+              <td class="theme">바이오시밀러 · 글로벌 신약</td>
+              <td class="catalyst">주력 바이오시밀러 제품군의 미국 및 유럽 시장 점유율 확대와 신규 고수익 제품 출시 기대감.</td>
             </tr>
             
-            <tr data-theme="빅테크 AI·SW">
+            <tr data-theme="IT·소프트웨어">
               <td class="rank" data-sort="35">35위</td>
-              <td class="name">삼성에스디에스</td>
-              <td class="mcap">11.2조원</td>
-              <td><span class="badge">IT</span></td>
-              <td class="theme">클라우드 및 생성형 AI</td>
-              <td class="catalyst">기업용 생성형 AI 서비스(Brity Copilot) 및 클라우드(CSP) 사업의 고성장 기대감 지속</td>
-            </tr>
-            
-            <tr data-theme="금융·보험">
-              <td class="rank" data-sort="35">약 35위</td>
-              <td class="name">메리츠금융지주</td>
-              <td class="mcap">11.2조원</td>
-              <td><span class="badge">금융</span></td>
-              <td class="theme">종합금융지주 · 주주환원</td>
-              <td class="catalyst">압도적인 자사주 매입 및 소각 등 적극적인 주주환원 정책과 계열사의 뛰어난 이익 창출력이 부각되고 있습니다.</td>
-            </tr>
-            
-            <tr data-theme="빅테크 AI·SW">
-              <td class="rank" data-sort="55">55위</td>
               <td class="name">LG씨엔에스</td>
-              <td class="mcap">8.5조원</td>
+              <td class="mcap">12.0조원</td>
               <td><span class="badge">IT</span></td>
-              <td class="theme">디지털 전환(DX) 및 클라우드</td>
-              <td class="catalyst">금융·공공 부문 대형 클라우드 전환 사업 수주 증가 및 생성형 AI 기반 기업용 솔루션 도입 확산</td>
+              <td class="theme">DX · 클라우드 · AI</td>
+              <td class="catalyst">기업들의 디지털 전환(DX) 가속화에 따른 클라우드 및 AI 기반 IT 서비스 수요 급증.</td>
             </tr>
             
-            <tr data-theme="유통·식음료·화장품">
-              <td class="rank" data-sort="55">약 55위</td>
-              <td class="name">아모레퍼시픽</td>
-              <td class="mcap">6.8조원</td>
-              <td><span class="badge">필수소비재</span></td>
-              <td class="theme">화장품 · 글로벌 K-뷰티</td>
-              <td class="catalyst">북미 및 서구권 시장에서의 브랜드 인지도 상승과 채널 다변화가 실적 개선을 견인하고 있습니다.</td>
+            <tr data-theme="IT·소프트웨어">
+              <td class="rank" data-sort="52">52위</td>
+              <td class="name">삼성에스디에스</td>
+              <td class="mcap">9.8조원</td>
+              <td><span class="badge">IT</span></td>
+              <td class="theme">클라우드 · 물류 IT</td>
+              <td class="catalyst">Cloud 사업의 고성장 지속 및 생성형 AI 서비스 &#x27;브리티 코파일럿&#x27; 도입 확대에 따른 수익성 개선.</td>
             </tr>
             
-            <tr data-theme="B2B·자동화·물류">
+            <tr data-theme="기타">
               <td class="rank" data-sort="115">115위</td>
-              <td class="name">삼성E&amp;A</td>
-              <td class="mcap">4.8조원</td>
-              <td><span class="badge">산업재</span></td>
-              <td class="theme">화공 플랜트 및 친환경 에너지</td>
-              <td class="catalyst">대형 해외 화공 플랜트 수주 잔고를 바탕으로 한 안정적 이익 창출 및 수소·탄소포집(CCUS) 신사업 기대</td>
-            </tr>
-            
-            <tr data-theme="바이오·의료기기">
-              <td class="rank" data-sort="115">약 115위</td>
-              <td class="name">한미약품</td>
-              <td class="mcap">3.5조원</td>
-              <td><span class="badge">헬스케어</span></td>
-              <td class="theme">혁신신약 · 개량신약</td>
-              <td class="catalyst">글로벌 제약사와의 기술 수출 파이프라인 진척 및 자체 개발 신약의 처방액 증가가 호재로 작용하고 있습니다.</td>
-            </tr>
-            
-            <tr data-theme="여행·숙박">
-              <td class="rank" data-sort="125">125위</td>
-              <td class="name">에스엠</td>
-              <td class="mcap">4.4조원</td>
-              <td><span class="badge">커뮤니케이션</span></td>
-              <td class="theme">엔터테인먼트 및 IP</td>
-              <td class="catalyst">멀티 레이블 체제 안정화와 소속 아티스트들의 글로벌 북미·유럽 투어 확대에 따른 실적 성장</td>
-            </tr>
-            
-            <tr data-theme="유통·식음료">
-              <td class="rank" data-sort="130">130위</td>
               <td class="name">코웨이</td>
-              <td class="mcap">4.2조원</td>
-              <td><span class="badge">필수소비재</span></td>
-              <td class="theme">렌탈 가전 및 헬스케어</td>
-              <td class="catalyst">해외 법인(말레이시아·미국 등)의 안정적인 성장과 국내 구독 경제 수요 확대에 따른 실적 호조</td>
+              <td class="mcap">4.5조원</td>
+              <td><span class="badge">임의소비재</span></td>
+              <td class="theme">렌탈 서비스 · 스마트 가전</td>
+              <td class="catalyst">국내외 렌탈 계정 수 순증세 유지 및 말레이시아 등 해외 법인의 견조한 성장세 지속.</td>
             </tr>
             
-            <tr data-theme="빅테크 AI·SW">
-              <td class="rank" data-sort="140">약 140위</td>
-              <td class="name">NHN</td>
+            <tr data-theme="화장품·K뷰티">
+              <td class="rank" data-sort="130">약 130위</td>
+              <td class="name">아모레퍼시픽</td>
+              <td class="mcap">7.2조원</td>
+              <td><span class="badge">필수소비재</span></td>
+              <td class="theme">화장품 · K-뷰티 수출</td>
+              <td class="catalyst">북미 및 서구권 중심의 글로벌 K-뷰티 수요 급증과 해외 법인 수익성 개선세가 실적 모멘텀을 견인하고 있습니다.</td>
+            </tr>
+            
+            <tr data-theme="소재·에너지">
+              <td class="rank" data-sort="142">142위</td>
+              <td class="name">삼성E&amp;A</td>
+              <td class="mcap">3.6조원</td>
+              <td><span class="badge">산업재</span></td>
+              <td class="theme">플랜트 · 수소 · 친환경 에너지</td>
+              <td class="catalyst">대규모 해외 화공 및 수처리 플랜트 수주 모멘텀과 수익성 위주의 수주 전략 결실.</td>
+            </tr>
+            
+            <tr data-theme="금융·지주사">
+              <td class="rank" data-sort="168">168위</td>
+              <td class="name">SK우</td>
+              <td class="mcap">3.0조원</td>
+              <td><span class="badge">금융</span></td>
+              <td class="theme">지주사 · 배당주</td>
+              <td class="catalyst">주주환원 정책 강화 및 고배당 매력에 따른 기관 및 외국인 투자자 관심 지속.</td>
+            </tr>
+            
+            <tr data-theme="금융·지주사">
+              <td class="rank" data-sort="185">약 185위</td>
+              <td class="name">메리츠금융지주</td>
+              <td class="mcap">5.2조원</td>
+              <td><span class="badge">금융</span></td>
+              <td class="theme">지주사 · 주주환원정책</td>
+              <td class="catalyst">업계 최고 수준의 자사주 매입 및 소각 등 강력한 주주환원 정책과 뛰어난 자본 효율성으로 시장의 재평가를 받고 있습니다.</td>
+            </tr>
+            
+            <tr data-theme="식음료·유통">
+              <td class="rank" data-sort="190">약 190위</td>
+              <td class="name">롯데웰푸드</td>
+              <td class="mcap">1.6조원</td>
+              <td><span class="badge">필수소비재</span></td>
+              <td class="theme">K-푸드 · 글로벌 제과 수출</td>
+              <td class="catalyst">해외 시장에서 K-스낵 및 빙과류 판매가 호조를 보이고 있으며, 합병 시너지에 따른 원가 절감이 가시화되고 있습니다.</td>
+            </tr>
+            
+            <tr data-theme="엔터·콘텐츠">
+              <td class="rank" data-sort="210">210위</td>
+              <td class="name">에스엠</td>
+              <td class="mcap">2.3조원</td>
+              <td><span class="badge">커뮤니케이션</span></td>
+              <td class="theme">엔터테인먼트 · IP · 멀티레이블</td>
+              <td class="catalyst">소속 아티스트들의 글로벌 팬덤 확장 및 북미·유럽 등 해외 콘서트 매출 다변화.</td>
+            </tr>
+            
+            <tr data-theme="바이오·헬스케어">
+              <td class="rank" data-sort="210">약 210위</td>
+              <td class="name">한미약품</td>
+              <td class="mcap">4.5조원</td>
+              <td><span class="badge">헬스케어</span></td>
+              <td class="theme">제약 · 바이오 신약개발</td>
+              <td class="catalyst">글로벌 제약사 기술 수출에 따른 안정적인 로열티 수익과 비만 치료제 등 혁신신약 파이프라인의 임상 진척 기대감이 높습니다.</td>
+            </tr>
+            
+            <tr data-theme="화장품·K뷰티">
+              <td class="rank" data-sort="215">약 215위</td>
+              <td class="name">코스맥스</td>
+              <td class="mcap">1.35조원</td>
+              <td><span class="badge">필수소비재</span></td>
+              <td class="theme">화장품 ODM · 글로벌 K-뷰티</td>
+              <td class="catalyst">미국 및 동남아 등 글로벌 고객사의 수주가 급증하고 있으며, 생산 효율성 개선을 통한 마진율 상승 기대감이 큽니다.</td>
+            </tr>
+            
+            <tr data-theme="항공·물류">
+              <td class="rank" data-sort="240">약 240위</td>
+              <td class="name">한진칼</td>
+              <td class="mcap">3.8조원</td>
+              <td><span class="badge">산업재</span></td>
+              <td class="theme">항공 지주사 · 경영권 모멘텀</td>
+              <td class="catalyst">대한항공과 아시아나항공의 통합 작업 진척에 따른 지주사 가치 재평가 및 자회사 실적 호조세가 이어지고 있습니다.</td>
+            </tr>
+            
+            <tr data-theme="반도체·소부장">
+              <td class="rank" data-sort="245">245위</td>
+              <td class="name">피에스케이홀딩스</td>
+              <td class="mcap">1.9조원</td>
+              <td><span class="badge">IT</span></td>
+              <td class="theme">반도체 장비 · 패키징</td>
+              <td class="catalyst">AI 반도체 수요 급증에 따른 고대역폭메모리(HBM) 관련 Reflow 장비 공급 확대.</td>
+            </tr>
+            
+            <tr data-theme="엔터·콘텐츠">
+              <td class="rank" data-sort="290">약 290위</td>
+              <td class="name">카카오게임즈</td>
+              <td class="mcap">1.1조원</td>
+              <td><span class="badge">커뮤니케이션</span></td>
+              <td class="theme">게임 퍼블리싱 · 신작 모멘텀</td>
+              <td class="catalyst">하반기 기대 신작 글로벌 출시 및 기존 라이브 게임의 매출 안정화를 통해 실적 턴어라운드 기대감이 유효합니다.</td>
+            </tr>
+            
+            <tr data-theme="기타">
+              <td class="rank" data-sort="310">약 310위</td>
+              <td class="name">IPARK현대산업개발</td>
+              <td class="mcap">1.0조원</td>
+              <td><span class="badge">산업재</span></td>
+              <td class="theme">주택 건설 · 도시정비사업</td>
+              <td class="catalyst">주요 도시정비사업 수주와 자체 사업 착공에 따른 분양 실적 인식으로 안정적인 캐시카우를 확보하고 있습니다.</td>
+            </tr>
+            
+            <tr data-theme="금융·지주사">
+              <td class="rank" data-sort="320">320위</td>
+              <td class="name">NICE평가정보</td>
+              <td class="mcap">1.4조원</td>
+              <td><span class="badge">금융</span></td>
+              <td class="theme">신용평가 · 데이터 빅데이터</td>
+              <td class="catalyst">개인신용평가 및 기업정보 데이터 수요 증가에 따른 안정적인 실적 성장.</td>
+            </tr>
+            
+            <tr data-theme="화장품·K뷰티">
+              <td class="rank" data-sort="330">약 330위</td>
+              <td class="name">한국콜마</td>
               <td class="mcap">2.8조원</td>
+              <td><span class="badge">필수소비재</span></td>
+              <td class="theme">화장품 ODM · 글로벌 수출</td>
+              <td class="catalyst">인디브랜드의 글로벌 진출 가속화에 따른 국내외 ODM 생산 물량 증가와 자회사 연우의 턴어라운드가 부각되고 있습니다.</td>
+            </tr>
+            
+            <tr data-theme="반도체·소부장">
+              <td class="rank" data-sort="340">약 340위</td>
+              <td class="name">케이씨텍</td>
+              <td class="mcap">9,500억원</td>
+              <td><span class="badge">IT</span></td>
+              <td class="theme">반도체 장비 · CMP 및 세정</td>
+              <td class="catalyst">메모리 및 파운드리 고객사의 첨단 공정 투자 확대에 따라 CMP 장비와 세정 장비의 공급 물량이 증가하고 있습니다.</td>
+            </tr>
+            
+            <tr data-theme="항공·물류">
+              <td class="rank" data-sort="380">약 380위</td>
+              <td class="name">대한항공</td>
+              <td class="mcap">8.5조원</td>
+              <td><span class="badge">산업재</span></td>
+              <td class="theme">항공운송 · 리오프닝</td>
+              <td class="catalyst">글로벌 여객 수요 회복 및 아시아나항공 합병에 따른 규모의 경제 기대감.</td>
+            </tr>
+            
+            <tr data-theme="IT·소프트웨어">
+              <td class="rank" data-sort="380">380위</td>
+              <td class="name">나이스정보통신</td>
+              <td class="mcap">1.1조원</td>
+              <td><span class="badge">IT</span></td>
+              <td class="theme">PG · 결제 시스템</td>
+              <td class="catalyst">오프라인 및 온라인 결제 시장 내 높은 시장 점유율을 바탕으로 한 안정적 거래액 증가.</td>
+            </tr>
+            
+            <tr data-theme="식음료·유통">
+              <td class="rank" data-sort="380">약 380위</td>
+              <td class="name">현대그린푸드</td>
+              <td class="mcap">6,500억원</td>
+              <td><span class="badge">필수소비재</span></td>
+              <td class="theme">단체급식 · B2B 푸드테크</td>
+              <td class="catalyst">국내 단체급식 및 식자재 유통 시장에서의 안정적인 실적 성장세와 함께 해외 사업 확장 기대감이 유입되고 있습니다. 주주환원 정책 강화 기조도 긍정적 모멘텀으로 작용하고 있습니다.</td>
+            </tr>
+            
+            <tr data-theme="반도체·소부장">
+              <td class="rank" data-sort="410">410위</td>
+              <td class="name">케이씨</td>
+              <td class="mcap">9,800억원</td>
+              <td><span class="badge">IT</span></td>
+              <td class="theme">반도체 장비 · 소재</td>
+              <td class="catalyst">반도체 전공정 장비 국산화 수혜 및 주요 고객사의 팹(Fab) 투자 확대에 따른 수주 기대.</td>
+            </tr>
+            
+            <tr data-theme="화장품·K뷰티">
+              <td class="rank" data-sort="420">약 420위</td>
+              <td class="name">아모레퍼시픽홀딩스</td>
+              <td class="mcap">7.2조원</td>
+              <td><span class="badge">임의소비재</span></td>
+              <td class="theme">화장품 · 지주사</td>
+              <td class="catalyst">자회사 아모레퍼시픽의 북미 및 서구권 글로벌 시장 실적 호조.</td>
+            </tr>
+            
+            <tr data-theme="항공·물류">
+              <td class="rank" data-sort="420">약 420위</td>
+              <td class="name">롯데렌탈</td>
+              <td class="mcap">2.1조원</td>
+              <td><span class="badge">산업재</span></td>
+              <td class="theme">렌터카 · 모빌리티 플랫폼</td>
+              <td class="catalyst">중고차 B2C 사업 확장과 오토렌탈 부문의 안정적인 현금 창출력을 바탕으로 주주환원 확대 기대감이 커지고 있습니다.</td>
+            </tr>
+            
+            <tr data-theme="바이오·헬스케어">
+              <td class="rank" data-sort="450">450위</td>
+              <td class="name">제이브이엠</td>
+              <td class="mcap">8,500억원</td>
+              <td><span class="badge">헬스케어</span></td>
+              <td class="theme">의약품 자동조제기 · 의료기기</td>
+              <td class="catalyst">북미 및 유럽 등 글로벌 시장에서 약국 자동화 시스템 수요 증가로 수출 호조 지속.</td>
+            </tr>
+            
+            <tr data-theme="화장품·K뷰티">
+              <td class="rank" data-sort="460">약 460위</td>
+              <td class="name">코스메카코리아</td>
+              <td class="mcap">6,800억원</td>
+              <td><span class="badge">필수소비재</span></td>
+              <td class="theme">화장품 ODM · 미국 법인 성장</td>
+              <td class="catalyst">미국 인디 뷰티 브랜드들의 폭발적인 성장세에 힘입어 현지 법인의 가동률이 상승하며 실적 고성장을 견인하고 있습니다.</td>
+            </tr>
+            
+            <tr data-theme="항공·물류">
+              <td class="rank" data-sort="510">약 510위</td>
+              <td class="name">HMM</td>
+              <td class="mcap">5.9조원</td>
+              <td><span class="badge">산업재</span></td>
+              <td class="theme">해운 · 물류</td>
+              <td class="catalyst">홍해 리스크 지속에 따른 글로벌 해상 운임 변동성 수혜 및 안정적 영업이익 창출.</td>
+            </tr>
+            
+            <tr data-theme="엔터·콘텐츠">
+              <td class="rank" data-sort="510">510위</td>
+              <td class="name">웹젠</td>
+              <td class="mcap">7,200억원</td>
+              <td><span class="badge">커뮤니케이션</span></td>
+              <td class="theme">게임 · IP 라이선스</td>
+              <td class="catalyst">자체 개발 신작 게임 출시 준비 및 뮤(MU) IP 기반 해외 제휴 확대를 통한 실적 반등 모멘텀.</td>
+            </tr>
+            
+            <tr data-theme="소재·에너지">
+              <td class="rank" data-sort="510">약 510위</td>
+              <td class="name">미원에스씨</td>
+              <td class="mcap">6,100억원</td>
+              <td><span class="badge">소재</span></td>
+              <td class="theme">특수화학 · UV 코팅 소재</td>
+              <td class="catalyst">반도체 및 디스플레이 공정에 사용되는 고부가가치 광경화제(UV) 수요 회복으로 수익성 개선이 기대됩니다.</td>
+            </tr>
+            
+            <tr data-theme="IT·소프트웨어">
+              <td class="rank" data-sort="550">약 550위</td>
+              <td class="name">NHN</td>
+              <td class="mcap">1.5조원</td>
               <td><span class="badge">커뮤니케이션</span></td>
               <td class="theme">게임 · 클라우드 · 결제</td>
-              <td class="catalyst">게임 사업부의 실적 개선과 클라우드(NHN클라우드) 및 페이코 중심의 수익성 중심 경영이 주목받고 있습니다.</td>
+              <td class="catalyst">게임 사업의 안정적 캐시카우 역할과 함께 클라우드 사업부의 공공·금융 시장 수주 확대가 실적 개선을 이끌고 있습니다.</td>
             </tr>
             
-            <tr data-theme="빅테크 AI·SW">
-              <td class="rank" data-sort="145">145위</td>
-              <td class="name">SK우</td>
-              <td class="mcap">3.6조원</td>
-              <td><span class="badge">금융</span></td>
-              <td class="theme">지주사 우선주 및 배당</td>
-              <td class="catalyst">정부의 밸류업 프로그램 수혜 기대감과 고배당 매력에 따른 우선주 수급 유입</td>
-            </tr>
-            
-            <tr data-theme="항공·물류·운송">
-              <td class="rank" data-sort="180">약 180위</td>
-              <td class="name">대한항공</td>
-              <td class="mcap">23.5조원</td>
-              <td><span class="badge">산업재</span></td>
-              <td class="theme">항공운송 · 여객 및 화물</td>
-              <td class="catalyst">아시아나항공 인수 통합 작업의 최종 마무리 단계 진입과 글로벌 여객 수요 회복에 따른 실적 호조.</td>
-            </tr>
-            
-            <tr data-theme="여행·레저·미디어">
-              <td class="rank" data-sort="180">약 180위</td>
-              <td class="name">CJ CGV</td>
-              <td class="mcap">1.2조원</td>
-              <td><span class="badge">임의소비재</span></td>
-              <td class="theme">영화관 · 글로벌 콘텐츠</td>
-              <td class="catalyst">글로벌 박스오피스 회복세와 체질 개선을 통한 수익성 개선 기대감이 작용하고 있습니다.</td>
-            </tr>
-            
-            <tr data-theme="유통·식음료">
-              <td class="rank" data-sort="180">약 180위</td>
-              <td class="name">현대그린푸드</td>
-              <td class="mcap">1.2조원</td>
-              <td><span class="badge">필수소비재</span></td>
-              <td class="theme">단체급식 · 식자재 유통</td>
-              <td class="catalyst">B2B 단체급식 사업의 안정적인 실적 성장과 더불어 해외 시장 확대 및 단체급식 디지털 전환 가속화로 주목받고 있습니다.</td>
-            </tr>
-            
-            <tr data-theme="반도체·소부장">
-              <td class="rank" data-sort="195">195위</td>
-              <td class="name">피에스케이홀딩스</td>
-              <td class="mcap">2.8조원</td>
-              <td><span class="badge">IT</span></td>
-              <td class="theme">반도체 패키징 장비</td>
-              <td class="catalyst">AI 반도체 수요 급증에 따른 고대역폭메모리(HBM) 및 어드밴스드 패키징용 디스컴(Descum) 장비 공급 확대</td>
-            </tr>
-            
-            <tr data-theme="B2B·자동화·물류">
-              <td class="rank" data-sort="210">약 210위</td>
-              <td class="name">롯데렌탈</td>
-              <td class="mcap">1.1조원</td>
-              <td><span class="badge">산업재</span></td>
-              <td class="theme">렌터카 · 모빌리티</td>
-              <td class="catalyst">중고차 B2C 사업 진출과 친환경 차량 렌탈 전환 가속화로 중장기 성장 동력이 확보되고 있습니다.</td>
-            </tr>
-            
-            <tr data-theme="유통·식음료">
-              <td class="rank" data-sort="210">약 210위</td>
-              <td class="name">코스맥스</td>
-              <td class="mcap">1.3조원</td>
-              <td><span class="badge">필수소비재</span></td>
-              <td class="theme">K-뷰티 · ODM</td>
-              <td class="catalyst">글로벌 인디 뷰티 브랜드들의 급성장에 따른 수혜로 국내외 ODM 물량이 폭증하며 실적 성장이 기대됩니다.</td>
-            </tr>
-            
-            <tr data-theme="유통·식음료·화장품">
-              <td class="rank" data-sort="220">약 220위</td>
-              <td class="name">한국콜마</td>
-              <td class="mcap">1.0조원</td>
-              <td><span class="badge">필수소비재</span></td>
-              <td class="theme">화장품 ODM · K-뷰티</td>
-              <td class="catalyst">글로벌 인디뷰티 브랜드들의 급성장에 힘입어 국내외 ODM 수주 물량이 사상 최대치를 경신하고 있습니다.</td>
-            </tr>
-            
-            <tr data-theme="핀테크·게임">
-              <td class="rank" data-sort="220">약 220위</td>
-              <td class="name">카카오게임즈</td>
-              <td class="mcap">1.2조원</td>
-              <td><span class="badge">커뮤니케이션</span></td>
-              <td class="theme">모바일·PC 게임 · 글로벌 퍼블리싱</td>
-              <td class="catalyst">신작 게임의 글로벌 시장 진출 가시화와 자회사 신작 라인업 확충을 통한 실적 턴어라운드 기대감이 유입되고 있습니다.</td>
-            </tr>
-            
-            <tr data-theme="유통·식음료">
-              <td class="rank" data-sort="240">약 240위</td>
-              <td class="name">롯데웰푸드</td>
-              <td class="mcap">1.1조원</td>
-              <td><span class="badge">필수소비재</span></td>
-              <td class="theme">글로벌 K-푸드 · 빙과/제과</td>
-              <td class="catalyst">해외 시장(인도 등)에서의 빼빼로 및 빙과류 브랜드 현지화 성공과 글로벌 B2B 소재 수출 확대가 기대됩니다.</td>
-            </tr>
-            
-            <tr data-theme="해운·물류">
-              <td class="rank" data-sort="250">약 250위</td>
-              <td class="name">HMM</td>
-              <td class="mcap">13.2조원</td>
-              <td><span class="badge">산업재</span></td>
-              <td class="theme">컨테이너선 · 해운</td>
-              <td class="catalyst">홍해 리스크 지속에 따른 글로벌 해상 운임 변동성과 대규모 친환경선박 투자를 통한 중장기 경쟁력 강화.</td>
-            </tr>
-            
-            <tr data-theme="금융·보험">
-              <td class="rank" data-sort="250">약 250위</td>
-              <td class="name">미래에셋생명</td>
-              <td class="mcap">9,500억원</td>
-              <td><span class="badge">금융</span></td>
-              <td class="theme">생명보험 · 변액보험</td>
-              <td class="catalyst">새로운 회계기준 도입 이후 안정적인 자본 건전성과 주주환원 정책 강화 기대감이 지속되고 있습니다.</td>
-            </tr>
-            
-            <tr data-theme="여행·레저·물류">
-              <td class="rank" data-sort="280">약 280위</td>
-              <td class="name">한진칼</td>
-              <td class="mcap">8,500억원</td>
-              <td><span class="badge">산업재</span></td>
-              <td class="theme">항공 지주사 · 대한항공</td>
-              <td class="catalyst">대한항공과 아시아나항공의 통합 작업 진척에 따른 지배구조 개편 및 기업가치 재평가 기대감이 유효합니다.</td>
-            </tr>
-            
-            <tr data-theme="반도체·소부장">
-              <td class="rank" data-sort="310">약 310위</td>
-              <td class="name">케이씨텍</td>
-              <td class="mcap">7,800억원</td>
-              <td><span class="badge">반도체</span></td>
-              <td class="theme">반도체 CMP/Cleaning 장비</td>
-              <td class="catalyst">국내 주요 메모리 반도체 업체의 설비투자(CAPEX) 재개와 함께 첨단 공정용 CMP 및 세정 장비 공급이 확대되고 있습니다.</td>
-            </tr>
-            
-            <tr data-theme="바이오·의료기기">
-              <td class="rank" data-sort="320">약 320위</td>
-              <td class="name">동국제약</td>
-              <td class="mcap">7,800억원</td>
-              <td><span class="badge">헬스케어</span></td>
-              <td class="theme">제약 · 헬스케어</td>
-              <td class="catalyst">전통 제약 사업의 안정적 성장과 더불어 헬스케어 및 화장품 부문의 수출 확대가 모멘텀으로 작용하고 있습니다.</td>
-            </tr>
-            
-            <tr data-theme="핀테크·게임">
-              <td class="rank" data-sort="350">350위</td>
-              <td class="name">NICE평가정보</td>
-              <td class="mcap">7,200억원</td>
-              <td><span class="badge">금융</span></td>
-              <td class="theme">신용평가 및 데이터 인프라</td>
-              <td class="catalyst">개인신용평가 및 기업 정보 데이터 수요의 구조적 증가와 빅테크·금융사와의 데이터 협업 확대</td>
-            </tr>
-            
-            <tr data-theme="유통·식음료">
-              <td class="rank" data-sort="350">약 350위</td>
-              <td class="name">슈피겐코리아</td>
-              <td class="mcap">6,500억원</td>
-              <td><span class="badge">임의소비재</span></td>
-              <td class="theme">모바일 액세서리 · 글로벌 이커머스</td>
-              <td class="catalyst">북미 및 유럽 시장에서의 안정적인 스마트폰 케이스 판매 호조와 원가율 개선으로 수익성이 증가하고 있습니다.</td>
-            </tr>
-            
-            <tr data-theme="화장품·유통">
-              <td class="rank" data-sort="380">약 380위</td>
-              <td class="name">아모레퍼시픽홀딩스</td>
-              <td class="mcap">7.8조원</td>
-              <td><span class="badge">임의소비재</span></td>
-              <td class="theme">지주사 · K-뷰티</td>
-              <td class="catalyst">북미 및 서구권 시장에서의 인디 브랜드 성장세와 자회사 아모레퍼시픽의 수익성 개선 기대감.</td>
-            </tr>
-            
-            <tr data-theme="B2B·자동화·물류">
-              <td class="rank" data-sort="380">약 380위</td>
-              <td class="name">IPARK현대산업개발</td>
-              <td class="mcap">5,900억원</td>
-              <td><span class="badge">산업재</span></td>
-              <td class="theme">주택 건설 · 자체 개발 사업</td>
-              <td class="catalyst">주요 자체 개발 사업 현장의 원가율 안정화와 양질의 수주 확보로 주택 부문 실적 정상화가 진행 중입니다.</td>
-            </tr>
-            
-            <tr data-theme="바이오·의료기기">
-              <td class="rank" data-sort="420">약 420위</td>
+            <tr data-theme="바이오·헬스케어">
+              <td class="rank" data-sort="580">약 580위</td>
               <td class="name">한미사이언스</td>
-              <td class="mcap">6.5조원</td>
-              <td><span class="badge">헬스케어</span></td>
-              <td class="theme">제약 지주사 · 신약개발</td>
-              <td class="catalyst">그룹 경영권 안정화 이후 본업 제약 사업의 연구개발(R&amp;D) 역량 집중과 글로벌 파트너십 확대.</td>
-            </tr>
-            
-            <tr data-theme="반도체·소부장">
-              <td class="rank" data-sort="420">420위</td>
-              <td class="name">케이씨</td>
-              <td class="mcap">5,800억원</td>
-              <td><span class="badge">IT</span></td>
-              <td class="theme">반도체 장비 및 소재</td>
-              <td class="catalyst">주요 반도체 고객사의 팹(Fab) 투자 재개에 따른 반도체 전공정 장비 및 가스 공급 장치 수요 회복</td>
-            </tr>
-            
-            <tr data-theme="여행·레저·미디어">
-              <td class="rank" data-sort="420">약 420위</td>
-              <td class="name">골프존홀딩스</td>
-              <td class="mcap">6,100억원</td>
-              <td><span class="badge">임의소비재</span></td>
-              <td class="theme">스크린골프 · 스포츠</td>
-              <td class="catalyst">골프 인구 저변 확대와 해외 스크린골프 사업의 가파른 성장세가 중장기 모멘텀으로 작용하고 있습니다.</td>
-            </tr>
-            
-            <tr data-theme="유통·식음료">
-              <td class="rank" data-sort="420">약 420위</td>
-              <td class="name">코스메카코리아</td>
-              <td class="mcap">5,200억원</td>
-              <td><span class="badge">필수소비재</span></td>
-              <td class="theme">K-뷰티 · 미국 법인 성장</td>
-              <td class="catalyst">미국 현지 고객사의 주문 확대와 생산 효율성 증대로 북미 시장을 중심으로 한 실적 고성장이 이어지고 있습니다.</td>
-            </tr>
-            
-            <tr data-theme="핀테크·게임">
-              <td class="rank" data-sort="480">480위</td>
-              <td class="name">웹젠</td>
-              <td class="mcap">4,200억원</td>
-              <td><span class="badge">IT</span></td>
-              <td class="theme">모바일 및 PC 게임</td>
-              <td class="catalyst">자체 개발작 및 글로벌 퍼블리싱 신작 게임 출시 기대감, IP 라이선스 수익 다변화</td>
-            </tr>
-            
-            <tr data-theme="유통·식음료">
-              <td class="rank" data-sort="480">약 480위</td>
-              <td class="name">마녀공장</td>
-              <td class="mcap">4,800억원</td>
-              <td><span class="badge">필수소비재</span></td>
-              <td class="theme">클린뷰티 · 글로벌 화장품</td>
-              <td class="catalyst">일본 및 북미 시장을 중심으로 한 스킨케어 제품 판매 호조와 채널 다변화로 고마장 수출이 확대되고 있습니다.</td>
-            </tr>
-            
-            <tr data-theme="바이오·의료기기">
-              <td class="rank" data-sort="510">약 510위</td>
-              <td class="name">한올바이오파마</td>
               <td class="mcap">4.8조원</td>
               <td><span class="badge">헬스케어</span></td>
-              <td class="theme">혁신신약 · 자가면역질환</td>
-              <td class="catalyst">파트너사를 통한 FcRn 신약 후보물질의 글로벌 임상 3상 진척 및 안구건조증 치료제 상용화 기대.</td>
+              <td class="theme">제약·바이오 지주사 · 경영권</td>
+              <td class="catalyst">그룹 내 경영권 안정화 및 계열사 혁신신약 개발 모멘텀 지속.</td>
             </tr>
             
-            <tr data-theme="바이오·의료기기">
-              <td class="rank" data-sort="510">510위</td>
-              <td class="name">제이브이엠</td>
-              <td class="mcap">3,800억원</td>
-              <td><span class="badge">헬스케어</span></td>
-              <td class="theme">약국 자동화 시스템</td>
-              <td class="catalyst">고령화에 따른 글로벌 약국 자동 조제기(ATDPS) 수요 증가 및 북미·유럽 시장 수출 확대</td>
+            <tr data-theme="식음료·유통">
+              <td class="rank" data-sort="580">580위</td>
+              <td class="name">지어소프트</td>
+              <td class="mcap">6,000억원</td>
+              <td><span class="badge">유통</span></td>
+              <td class="theme">오아시스마켓 · 이커머스 · 새벽배송</td>
+              <td class="catalyst">자회사 오아시스의 견조한 실적 기반 이커머스 시장 내 차별화된 흑자 경영 부각.</td>
             </tr>
             
-            <tr data-theme="철강·소재">
-              <td class="rank" data-sort="520">약 520위</td>
-              <td class="name">한국철강</td>
-              <td class="mcap">4,900억원</td>
-              <td><span class="badge">소재</span></td>
-              <td class="theme">철강 · 철근</td>
-              <td class="catalyst">전기대가 안정화 및 국내 건설·인프라 향 철근 수요 회복 기대감으로 실적 턴어라운드가 시도되고 있습니다.</td>
-            </tr>
-            
-            <tr data-theme="유통·식음료">
-              <td class="rank" data-sort="520">약 520위</td>
-              <td class="name">청담글로벌</td>
-              <td class="mcap">4,500억원</td>
-              <td><span class="badge">임의소비재</span></td>
-              <td class="theme">글로벌 이커머스 · 뷰티 유통</td>
-              <td class="catalyst">중국 및 동남아 주요 이커머스 플랫폼 내 K-뷰티 브랜드 독점 유통 물량 증가로 외형 성장이 지속되고 있습니다.</td>
-            </tr>
-            
-            <tr data-theme="반도체·소부장">
-              <td class="rank" data-sort="550">약 550위</td>
-              <td class="name">미원에스씨</td>
-              <td class="mcap">4,100억원</td>
-              <td><span class="badge">소재</span></td>
-              <td class="theme">특수화학 · 전자재료 소재</td>
-              <td class="catalyst">글로벌 고객사향 광경화형 특수 화학소재(코팅제 등) 공급 물량이 회복되며 수익성이 개선되고 있습니다.</td>
-            </tr>
-            
-            <tr data-theme="B2B·자동화·물류">
+            <tr data-theme="기타">
               <td class="rank" data-sort="580">약 580위</td>
-              <td class="name">아이마켓코리아</td>
-              <td class="mcap">4,400억원</td>
-              <td><span class="badge">산업재</span></td>
-              <td class="theme">B2B MRO · 산업자재</td>
-              <td class="catalyst">대기업 고객사 대상 MRO 공급 안정화와 더불어 데이터센터 등 신규 인프라 사업 수혜가 기대됩니다.</td>
+              <td class="name">슈피겐코리아</td>
+              <td class="mcap">5,200억원</td>
+              <td><span class="badge">임의소비재</span></td>
+              <td class="theme">스마트폰 액세서리 · 글로벌 이커머스</td>
+              <td class="catalyst">북미 및 유럽 시장에서의 안정적인 모바일 케이스 판매 호조와 원가율 개선으로 견조한 실적을 기록 중입니다.</td>
             </tr>
             
-            <tr data-theme="핀테크·게임">
-              <td class="rank" data-sort="590">590위</td>
-              <td class="name">나이스정보통신</td>
-              <td class="mcap">2,900억원</td>
-              <td><span class="badge">IT</span></td>
-              <td class="theme">결제(PG/VAN) 서비스</td>
-              <td class="catalyst">온·오프라인 결제 거래액 증가와 무인화 매장 확대에 따른 VAN 및 PG 부문 수익성 개선</td>
-            </tr>
-            
-            <tr data-theme="B2B·자동화·물류">
-              <td class="rank" data-sort="610">약 610위</td>
-              <td class="name">삼현</td>
-              <td class="mcap">3,800억원</td>
-              <td><span class="badge">산업재</span></td>
-              <td class="theme">모션제어 · 로봇 부품</td>
-              <td class="catalyst">친환경 자동차용 구동 시스템 및 로봇용 모션 제어기 국산화 성공에 따른 신규 고객사 확보가 기대됩니다.</td>
-            </tr>
-            
-            <tr data-theme="지주사·그린케미칼">
-              <td class="rank" data-sort="620">약 620위</td>
-              <td class="name">SK디스커버리</td>
-              <td class="mcap">3.5조원</td>
-              <td><span class="badge">소재</span></td>
-              <td class="theme">친환경 소재 · 헬스케어 지주</td>
-              <td class="catalyst">자회사 SK케미칼과 SK바이오사이언스의 친환경 코폴리에스터 및 백신 사업 성장에 따른 지분 가치 부각.</td>
-            </tr>
-            
-            <tr data-theme="반도체·소부장">
+            <tr data-theme="기타">
               <td class="rank" data-sort="620">620위</td>
-              <td class="name">유니퀘스트</td>
-              <td class="mcap">2,500억원</td>
-              <td><span class="badge">IT</span></td>
-              <td class="theme">반도체 비메모리 유통</td>
-              <td class="catalyst">차량용 반도체 및 AI 서버용 비메모리 솔루션 공급 확대에 따른 매출 성장세</td>
-            </tr>
-            
-            <tr data-theme="B2B·자동화·물류">
-              <td class="rank" data-sort="680">680위</td>
               <td class="name">동아지질</td>
-              <td class="mcap">2,100억원</td>
+              <td class="mcap">5,300억원</td>
               <td><span class="badge">산업재</span></td>
-              <td class="theme">지반조사 및 터널 토목</td>
-              <td class="catalyst">국내외 지하철, GTX 및 해외 인프라 건설 투자 확대에 따른 지반 개량 및 터널 공사 수주 증가</td>
+              <td class="theme">특수토목 · 지하철 · SOC</td>
+              <td class="catalyst">해외 지하 인프라 및 GTX 등 국내 대형 토목 프로젝트 수주 가시화.</td>
             </tr>
             
-            <tr data-theme="반도체·소부장">
+            <tr data-theme="소재·에너지">
+              <td class="rank" data-sort="640">약 640위</td>
+              <td class="name">삼현</td>
+              <td class="mcap">4,300억원</td>
+              <td><span class="badge">산업재</span></td>
+              <td class="theme">로보틱스 · 스마트 모빌리티 구동조절기</td>
+              <td class="catalyst">로봇 및 친환경 차량용 모션컨트롤러 기술력을 바탕으로 신규 고객사 확보 및 대량 양산 체제에 돌입했습니다.</td>
+            </tr>
+            
+            <tr data-theme="바이오·헬스케어">
+              <td class="rank" data-sort="650">약 650위</td>
+              <td class="name">한올바이오파마</td>
+              <td class="mcap">3.9조원</td>
+              <td><span class="badge">헬스케어</span></td>
+              <td class="theme">바이오 · 혁신신약 기술수출</td>
+              <td class="catalyst">자가면역질환 치료제 및 안구건조증 치료제 글로벌 임상 순항에 따른 기술료 기대.</td>
+            </tr>
+            
+            <tr data-theme="엔터·콘텐츠">
+              <td class="rank" data-sort="680">680위</td>
+              <td class="name">디지털대성</td>
+              <td class="mcap">4,600억원</td>
+              <td><span class="badge">필수소비재</span></td>
+              <td class="theme">온라인 교육 · 에듀테크</td>
+              <td class="catalyst">대성마이맥 플랫폼의 수험생 트래픽 증가 및 고등 온라인 교육 시장 점유율 확대.</td>
+            </tr>
+            
+            <tr data-theme="바이오·헬스케어">
               <td class="rank" data-sort="680">약 680위</td>
-              <td class="name">매커스</td>
+              <td class="name">동국제약</td>
+              <td class="mcap">1.2조원</td>
+              <td><span class="badge">헬스케어</span></td>
+              <td class="theme">제약 · 헬스케어 화장품</td>
+              <td class="catalyst">일반의약품의 꾸준한 성장과 더불어 헬스케어 및 화장품(센텔라 등) 사업부의 고마익 포트폴리오 다변화가 진행 중입니다.</td>
+            </tr>
+            
+            <tr data-theme="화장품·K뷰티">
+              <td class="rank" data-sort="690">약 690위</td>
+              <td class="name">마녀공장</td>
               <td class="mcap">3,800억원</td>
-              <td><span class="badge">IT</span></td>
-              <td class="theme">비메모리 반도체 유통</td>
-              <td class="catalyst">AMD 등 글로벌 반도체 솔루션 유통 확대와 AI 서버 관련 부품 수요 증가가 실적 호조를 이끌고 있습니다.</td>
+              <td><span class="badge">필수소비재</span></td>
+              <td class="theme">클린뷰티 · 글로벌 화장품</td>
+              <td class="catalyst">일본 및 북미 시장에서의 브랜드 인지도 상승에 힘입어 주력 제품군 판매량이 고성장세를 기록하고 있습니다.</td>
             </tr>
             
-            <tr data-theme="사이버보안">
-              <td class="rank" data-sort="680">약 680위</td>
-              <td class="name">지니언스</td>
+            <tr data-theme="기타">
+              <td class="rank" data-sort="720">약 720위</td>
+              <td class="name">에스원</td>
+              <td class="mcap">3.1조원</td>
+              <td><span class="badge">산업재</span></td>
+              <td class="theme">보안서비스 · 건물관리</td>
+              <td class="catalyst">AI 기반 무인화 보안 솔루션 수요 증가 및 안정적인 현금 창출력.</td>
+            </tr>
+            
+            <tr data-theme="IT·소프트웨어">
+              <td class="rank" data-sort="720">약 720위</td>
+              <td class="name">아시아나IDT</td>
               <td class="mcap">3,400억원</td>
               <td><span class="badge">IT</span></td>
-              <td class="theme">EDR · 제로트러스트 보안</td>
-              <td class="catalyst">공공 및 금융 기관의 제로트러스트 보안 가이드라인 도입에 따른 EDR(단말기 위협 탐지 및 대응) 솔루션 수요가 증가하고 있습니다.</td>
+              <td class="theme">항공 IT · 그룹 디지털 전환</td>
+              <td class="catalyst">아시아나항공의 통합 및 그룹사 전산 시스템 고도화 과정에서 IT 서비스 수혜가 기대되고 있습니다.</td>
             </tr>
             
-            <tr data-theme="바이오·화학">
-              <td class="rank" data-sort="710">약 710위</td>
-              <td class="name">대정화금</td>
-              <td class="mcap">3,500억원</td>
-              <td><span class="badge">소재</span></td>
-              <td class="theme">시약 · 실험용 화학제품</td>
-              <td class="catalyst">바이오 제약 및 실험용 시약 국산화 수요 증가에 따라 안정적인 실적 성장세를 유지하고 있습니다.</td>
-            </tr>
-            
-            <tr data-theme="여행·숙박">
+            <tr data-theme="엔터·콘텐츠">
               <td class="rank" data-sort="750">750위</td>
               <td class="name">대원미디어</td>
-              <td class="mcap">1,700억원</td>
+              <td class="mcap">3,900억원</td>
               <td><span class="badge">커뮤니케이션</span></td>
-              <td class="theme">콘텐츠 IP 및 유통</td>
-              <td class="catalyst">글로벌 인기 IP(애니메이션 및 완구) 유통 사업 확장과 자체 IP 확보를 통한 글로벌 판권 수익 증가</td>
+              <td class="theme">콘텐츠 · 애니메이션 · IP</td>
+              <td class="catalyst">글로벌 인기 IP 판권 확보 및 자체 애니메이션 제작 사업 확장에 따른 수익 다변화.</td>
             </tr>
             
-            <tr data-theme="디지털미디어·광고">
+            <tr data-theme="기타">
               <td class="rank" data-sort="750">약 750위</td>
-              <td class="name">KT나스미디어</td>
-              <td class="mcap">3,200억원</td>
-              <td><span class="badge">커뮤니케이션</span></td>
-              <td class="theme">디지털 광고 · 미디어렙</td>
-              <td class="catalyst">디지털 광고 시장의 점유율 확대와 KT 그룹 시너지를 통한 미디어 광고 효율화가 기대됩니다.</td>
+              <td class="name">골프존홀딩스</td>
+              <td class="mcap">1조원</td>
+              <td><span class="badge">임의소비재</span></td>
+              <td class="theme">스크린골프 · 레저</td>
+              <td class="catalyst">국내 스크린골프 시장의 안정적 점유율 유지와 해외 골프존 시뮬레이터 수출 확대로 글로벌 실적 성장이 가속화되고 있습니다.</td>
             </tr>
             
-            <tr data-theme="B2B·자동화·물류">
-              <td class="rank" data-sort="750">약 750위</td>
-              <td class="name">자이에스앤디</td>
-              <td class="mcap">3,100억원</td>
-              <td><span class="badge">산업재</span></td>
-              <td class="theme">주택 건축 · 부동산 IT</td>
-              <td class="catalyst">주택 브랜드 신뢰도 회복과 함께 중소형 주택 및 홈네트워크 연계 사업을 통한 안정적 실적 유지가 부각되고 있습니다.</td>
-            </tr>
-            
-            <tr data-theme="B2B·보안·자동화">
+            <tr data-theme="바이오·헬스케어">
               <td class="rank" data-sort="780">약 780위</td>
-              <td class="name">에스원</td>
-              <td class="mcap">2.4조원</td>
-              <td><span class="badge">산업재</span></td>
-              <td class="theme">시큐리티 · 빌딩관리</td>
-              <td class="catalyst">스마트 빌딩 솔루션 및 정보보안 서비스 수요 증가로 인한 안정적인 렌탈 수익과 이익 성장.</td>
-            </tr>
-            
-            <tr data-theme="빅테크 AI·SW">
-              <td class="rank" data-sort="810">810위</td>
-              <td class="name">디지털대성</td>
-              <td class="mcap">1,400억원</td>
-              <td><span class="badge">커뮤니케이션</span></td>
-              <td class="theme">에듀테크 및 온라인 교육</td>
-              <td class="catalyst">고등 온라인 교육 시장 내 &#x27;대성마이맥&#x27; 브랜드 점유율 유지 및 AI 기반 맞춤형 학습 콘텐츠 강화</td>
-            </tr>
-            
-            <tr data-theme="클라우드·IT서비스">
-              <td class="rank" data-sort="850">약 850위</td>
-              <td class="name">가비아</td>
-              <td class="mcap">2,800억원</td>
-              <td><span class="badge">IT</span></td>
-              <td class="theme">클라우드 서비스 · IDC</td>
-              <td class="catalyst">기업들의 클라우드 전환 가속화에 따른 호스팅 및 IDC 사업부의 안정적인 매출 성장이 부각되고 있습니다.</td>
-            </tr>
-            
-            <tr data-theme="여행·숙박">
-              <td class="rank" data-sort="850">약 850위</td>
-              <td class="name">글로벌텍스프리</td>
-              <td class="mcap">2,800억원</td>
-              <td><span class="badge">금융</span></td>
-              <td class="theme">택스리펀드 · 외국인 관광</td>
-              <td class="catalyst">방한 외국인 관광객 급증에 따른 사후 면세 환급(Tax Refund) 거래액 증가로 실적 턴어라운드가 본격화되고 있습니다.</td>
-            </tr>
-            
-            <tr data-theme="유통·식음료">
-              <td class="rank" data-sort="880">880위</td>
-              <td class="name">지어소프트</td>
-              <td class="mcap">1,200억원</td>
-              <td><span class="badge">IT</span></td>
-              <td class="theme">오아시스마켓 및 이커머스</td>
-              <td class="catalyst">자회사 오아시스의 새벽배송 시장 점유율 확대 및 라이브커머스 등 신규 플랫폼 성장 모멘텀</td>
-            </tr>
-            
-            <tr data-theme="바이오·의료기기">
-              <td class="rank" data-sort="890">약 890위</td>
               <td class="name">지씨지놈</td>
-              <td class="mcap">2,400억원</td>
+              <td class="mcap">3,100억원</td>
               <td><span class="badge">헬스케어</span></td>
-              <td class="theme">유전체 분석 · 암 진단</td>
-              <td class="catalyst">액체생검 기반의 암 조기 진단 서비스 상용화 가속화와 글로벌 진단 수탁 수요 증가로 성장 모멘텀이 부각되고 있습니다.</td>
+              <td class="theme">유전체 분석 · 암 조기진단</td>
+              <td class="catalyst">액체생검 기반 암 조기진단 서비스의 상용화 확대와 의료기관 공급망 다변화로 성장 동력을 확보하고 있습니다.</td>
             </tr>
             
-            <tr data-theme="바이오·의료기기">
-              <td class="rank" data-sort="920">920위</td>
-              <td class="name">JW신약</td>
-              <td class="mcap">1,050억원</td>
-              <td><span class="badge">헬스케어</span></td>
-              <td class="theme">전문의약품 및 탈모 치료제</td>
-              <td class="catalyst">오리지널 의약품 판권 확보를 통한 안정적 매출 기반 유지 및 탈모 치료제 라인업 강화</td>
-            </tr>
-            
-            <tr data-theme="유통·식음료·화장품">
-              <td class="rank" data-sort="920">약 920위</td>
-              <td class="name">네오팜</td>
-              <td class="mcap">2,200억원</td>
-              <td><span class="badge">필수소비재</span></td>
-              <td class="theme">더마 화장품 · 민감성 스킨케어</td>
-              <td class="catalyst">국내외 민감성 스킨케어 시장에서의 탄탄한 브랜드 충성도를 바탕으로 꾸준한 실적 성장을 기록 중입니다.</td>
-            </tr>
-            
-            <tr data-theme="B2B·자동화·물류">
-              <td class="rank" data-sort="920">약 920위</td>
-              <td class="name">아시아나IDT</td>
-              <td class="mcap">2,200억원</td>
+            <tr data-theme="반도체·소부장">
+              <td class="rank" data-sort="820">820위</td>
+              <td class="name">유니퀘스트</td>
+              <td class="mcap">3,300억원</td>
               <td><span class="badge">IT</span></td>
-              <td class="theme">항공 IT · 그룹사 디지털전환</td>
-              <td class="catalyst">아시아나항공 및 그룹 계열사 대상 IT 시스템 통합 및 항공 부문 디지털 전환(DT) 수요가 지속되고 있습니다.</td>
+              <td class="theme">비메모리 반도체 유통 · 자율주행</td>
+              <td class="catalyst">차량용 반도체 및 AI 솔루션 유통 사업의 성장성과 자회사의 자율주행 기술력 부각.</td>
             </tr>
             
-            <tr data-theme="항공·물류·운송">
-              <td class="rank" data-sort="950">약 950위</td>
-              <td class="name">한진</td>
-              <td class="mcap">1.7조원</td>
-              <td><span class="badge">산업재</span></td>
-              <td class="theme">택배 · 물류 인프라</td>
-              <td class="catalyst">스마트 물류센터 자동화 도입을 통한 비용 절감 및 글로벌 이커머스 물동량 처리 확대.</td>
+            <tr data-theme="화장품·K뷰티">
+              <td class="rank" data-sort="820">약 820위</td>
+              <td class="name">청담글로벌</td>
+              <td class="mcap">2,900억원</td>
+              <td><span class="badge">임의소비재</span></td>
+              <td class="theme">글로벌 이커머스 · K-뷰티 유통</td>
+              <td class="catalyst">중국 및 동남아 주요 이커머스 플랫폼을 통한 K-뷰티 브랜드 유통 판매량이 반등하며 실적 개선세를 보이고 있습니다.</td>
             </tr>
             
-            <tr data-theme="B2B·자동화·물류">
-              <td class="rank" data-sort="950">950위</td>
+            <tr data-theme="금융·지주사">
+              <td class="rank" data-sort="830">약 830위</td>
+              <td class="name">SK디스커버리</td>
+              <td class="mcap">2.4조원</td>
+              <td><span class="badge">금융</span></td>
+              <td class="theme">그린케미칼 · 바이오 지주사</td>
+              <td class="catalyst">자회사들의 친환경 소재 및 백신 사업 포트폴리오 다변화 기대.</td>
+            </tr>
+            
+            <tr data-theme="엔터·콘텐츠">
+              <td class="rank" data-sort="890">약 890위</td>
+              <td class="name">CJ CGV</td>
+              <td class="mcap">8,500억원</td>
+              <td><span class="badge">커뮤니케이션</span></td>
+              <td class="theme">영화관 · 엔터테인먼트</td>
+              <td class="catalyst">글로벌 영화 흥행작 라인업 회복과 베트남·인도네시아 등 해외 법인의 빠른 실적 정상화로 영업이익 개선세가 뚜렷합니다.</td>
+            </tr>
+            
+            <tr data-theme="IT·소프트웨어">
+              <td class="rank" data-sort="890">약 890위</td>
+              <td class="name">지니언스</td>
+              <td class="mcap">2,600억원</td>
+              <td><span class="badge">IT</span></td>
+              <td class="theme">사이버 보안 ·로컬 네트워크 제로트러스트</td>
+              <td class="catalyst">공공 및 금융 기관의 제로트러스트 보안 도입 의무화 정책에 따라 단말 보안(EDR) 솔루션 공급이 급증하고 있습니다.</td>
+            </tr>
+            
+            <tr data-theme="기타">
+              <td class="rank" data-sort="910">910위</td>
               <td class="name">에스텍</td>
-              <td class="mcap">950억원</td>
+              <td class="mcap">2,700억원</td>
               <td><span class="badge">산업재</span></td>
-              <td class="theme">종합 시설관리 및 경비</td>
-              <td class="catalyst">대형 빌딩 및 기업 본사 대상 통합 시설관리(FM) 수요 증가에 따른 안정적인 실적 유지</td>
+              <td class="theme">인프라 관리 · 보안 서비스</td>
+              <td class="catalyst">건물 종합 관리 및 보안 서비스 수요 안정성 기반의 꾸준한 실적 시현.</td>
             </tr>
             
-            <tr data-theme="핀테크·게임">
+            <tr data-theme="소재·에너지">
+              <td class="rank" data-sort="920">약 920위</td>
+              <td class="name">한국철강</td>
+              <td class="mcap">8,000억원</td>
+              <td><span class="badge">소재</span></td>
+              <td class="theme">철강 · 철근 제조</td>
+              <td class="catalyst">국내 건설 경기 부진 속에서도 전기로 효율성 개선 및 친환경 제강 공정 도입을 통한 원가 절감 노력이 지속되고 있습니다.</td>
+            </tr>
+            
+            <tr data-theme="기타">
+              <td class="rank" data-sort="950">약 950위</td>
+              <td class="name">자이에스앤디</td>
+              <td class="mcap">2,400억원</td>
+              <td><span class="badge">산업재</span></td>
+              <td class="theme">프롭테크 · 주택 건축 및 홈 네트워크</td>
+              <td class="catalyst">그룹사 브랜드 인지도를 바탕으로 한 주택 도급 공사와 홈케어 IT 서비스 부문의 안정적인 성장이 지속되고 있습니다.</td>
+            </tr>
+            
+            <tr data-theme="금융·지주사">
+              <td class="rank" data-sort="980">약 980위</td>
+              <td class="name">롯데손해보험</td>
+              <td class="mcap">1.7조원</td>
+              <td><span class="badge">금융</span></td>
+              <td class="theme">손해보험 · M&amp;A</td>
+              <td class="catalyst">장기인보험 중심의 포트폴리오 개선을 통한 수익성 지표(K-ICS) 안정화.</td>
+            </tr>
+            
+            <tr data-theme="바이오·헬스케어">
+              <td class="rank" data-sort="980">980위</td>
+              <td class="name">JW신약</td>
+              <td class="mcap">2,200억원</td>
+              <td><span class="badge">헬스케어</span></td>
+              <td class="theme">제약 · 탈모치료제 · CMO</td>
+              <td class="catalyst">주력 탈모 치료제 및 피부과 전문의약품 매출 성장과 신사업 모멘텀 탐색.</td>
+            </tr>
+            
+            <tr data-theme="IT·소프트웨어">
+              <td class="rank" data-sort="980">약 980위</td>
+              <td class="name">케이아이엔엑스</td>
+              <td class="mcap">7,500억원</td>
+              <td><span class="badge">IT</span></td>
+              <td class="theme">인터넷 연동(IX) · 데이터센터</td>
+              <td class="catalyst">트래픽 증가에 따른 인터넷 연동(IX) 서비스 수요 확대와 데이터센터(IDC) 가동률 상승으로 안정적인 실적 성장이 전망됩니다.</td>
+            </tr>
+            
+            <tr data-theme="금융·지주사">
               <td class="rank" data-sort="980">약 980위</td>
               <td class="name">리파인</td>
-              <td class="mcap">1,900억원</td>
-              <td><span class="badge">IT</span></td>
-              <td class="theme">프롭테크 · 대출 권리조사</td>
-              <td class="catalyst">금융기관의 전세대출 및 주택담보대출 프로세스 디지털화에 따른 비대면 권리조사 서비스 수요가 안정적입니다.</td>
-            </tr>
-            
-            <tr data-theme="금융·보험">
-              <td class="rank" data-sort="1100">약 1100위</td>
-              <td class="name">롯데손해보험</td>
-              <td class="mcap">1.3조원</td>
+              <td class="mcap">2,200억원</td>
               <td><span class="badge">금융</span></td>
-              <td class="theme">손해보험 · IFRS17</td>
-              <td class="catalyst">내재가치(EV) 중심의 체질 개선 완료 및 매각 기대감에 따른 주가 변동성 확대.</td>
+              <td class="theme">프롭테크 · 전세대출 권리조사</td>
+              <td class="catalyst">시중은행의 전세대출 프로세스 디지털화에 따른 권리조사 서비스 수요가 꾸준히 유지되며 안정적 이익을 창출하고 있습니다.</td>
             </tr>
             
-            <tr data-theme="핀테크·게임">
-              <td class="rank" data-sort="1100">약 1100위</td>
+            <tr data-theme="바이오·헬스케어">
+              <td class="rank" data-sort="1050">약 1050위</td>
+              <td class="name">삼진제약</td>
+              <td class="mcap">1.3조원</td>
+              <td><span class="badge">헬스케어</span></td>
+              <td class="theme">제약 · 의약품</td>
+              <td class="catalyst">일반의약품 및 전문의약품의 고른 성장과 신규 품목 도입을 통한 실적 성장.</td>
+            </tr>
+            
+            <tr data-theme="소재·에너지">
+              <td class="rank" data-sort="1050">약 1,050위</td>
+              <td class="name">대정화금</td>
+              <td class="mcap">6,800억원</td>
+              <td><span class="badge">소재</span></td>
+              <td class="theme">시약 · 실험용 화학제품</td>
+              <td class="catalyst">바이오 및 제약 R&amp;D 투자 확대에 따른 고순도 실험용 시약 및 원료 의약품 수요가 꾸준히 증가하고 있습니다.</td>
+            </tr>
+            
+            <tr data-theme="항공·물류">
+              <td class="rank" data-sort="1120">약 1120위</td>
+              <td class="name">한진</td>
+              <td class="mcap">1.1조원</td>
+              <td><span class="badge">산업재</span></td>
+              <td class="theme">택배 · 물류 인프라</td>
+              <td class="catalyst">대형 터미널 자동화 투자를 통한 원가 절감 및 글로벌 물류 네트워크 확대.</td>
+            </tr>
+            
+            <tr data-theme="IT·소프트웨어">
+              <td class="rank" data-sort="1120">약 1,120위</td>
+              <td class="name">가비아</td>
+              <td class="mcap">6,200억원</td>
+              <td><span class="badge">IT</span></td>
+              <td class="theme">클라우드 · 도메인 · 호스팅</td>
+              <td class="catalyst">중소기업(SMB) 대상 클라우드 서비스 및 그룹웨어 수요 증가와 더불어 자회사 인프라닉스의 클라우드 수주가 부각됩니다.</td>
+            </tr>
+            
+            <tr data-theme="IT·소프트웨어">
+              <td class="rank" data-sort="1150">약 1,150위</td>
+              <td class="name">엑스게이트</td>
+              <td class="mcap">2,000억원</td>
+              <td><span class="badge">IT</span></td>
+              <td class="theme">네트워크 보안 · VPN 방화벽</td>
+              <td class="catalyst">재택근무 및 클라우드 전환에 따른 가상사설망(VPN)과 차세대 방화벽 수요 증가로 공공 부문 수주가 확대되고 있습니다.</td>
+            </tr>
+            
+            <tr data-theme="식음료·유통">
+              <td class="rank" data-sort="1200">약 1,200위</td>
+              <td class="name">아이마켓코리아</td>
+              <td class="mcap">5,800억원</td>
+              <td><span class="badge">산업재</span></td>
+              <td class="theme">B2B MRO · 산업용 자재</td>
+              <td class="catalyst">대기업 고객사 대상 MRO(소모성 자재 구매 대행) 물량 안정화와 함께 첨단 산업 단지 투자에 따른 신규 수주 기대감이 있습니다.</td>
+            </tr>
+            
+            <tr data-theme="바이오·헬스케어">
+              <td class="rank" data-sort="1200">약 1,200위</td>
+              <td class="name">프로티나</td>
+              <td class="mcap">1,800억원</td>
+              <td><span class="badge">헬스케어</span></td>
+              <td class="theme">단백질 상호작용 분석 · 바이오마커</td>
+              <td class="catalyst">독자적인 단백질 단분자 분석 기술을 기반으로 글로벌 제약사들과의 공동 연구 및 기술 이전 기대감이 높아지고 있습니다. 신약 개발 효율성을 높이는 혁신 플랫폼으로 주목받고 있습니다.</td>
+            </tr>
+            
+            <tr data-theme="소재·에너지">
+              <td class="rank" data-sort="1250">약 1250위</td>
+              <td class="name">KISCO홀딩스</td>
+              <td class="mcap">9,500억원</td>
+              <td><span class="badge">소재</span></td>
+              <td class="theme">철강 · 지주사</td>
+              <td class="catalyst">안정적인 철강 자회사 실적 바탕의 우수한 재무구조 및 주주환원 정책.</td>
+            </tr>
+            
+            <tr data-theme="금융·지주사">
+              <td class="rank" data-sort="1250">약 1,250위</td>
+              <td class="name">글로벌텍스프리</td>
+              <td class="mcap">1,800억원</td>
+              <td><span class="badge">금융</span></td>
+              <td class="theme">텍스리펀드 · 외국인 관광객 수혜</td>
+              <td class="catalyst">방한 외국인 관광객의 지속적인 증가와 함께 사후면세 환급액이 빠르게 늘어나며 본업 턴어라운드가 가속화되고 있습니다.</td>
+            </tr>
+            
+            <tr data-theme="반도체·소부장">
+              <td class="rank" data-sort="1280">약 1,280위</td>
+              <td class="name">매커스</td>
+              <td class="mcap">5,400억원</td>
+              <td><span class="badge">IT</span></td>
+              <td class="theme">반도체 유통 · FPGA</td>
+              <td class="catalyst">AMD(자일링스) 등 글로벌 반도체 솔루션 공급 확대와 국내 AI 및 데이터센터 인프라 투자 수혜로 실적이 급성장하고 있습니다.</td>
+            </tr>
+            
+            <tr data-theme="금융·지주사">
+              <td class="rank" data-sort="1320">약 1320위</td>
+              <td class="name">DB</td>
+              <td class="mcap">8,800억원</td>
+              <td><span class="badge">금융</span></td>
+              <td class="theme">IT 서비스 · 지주사</td>
+              <td class="catalyst">그룹 계열사 대상 IT 서비스 안정적 매출 확보 및 브랜드 가치 상승.</td>
+            </tr>
+            
+            <tr data-theme="화장품·K뷰티">
+              <td class="rank" data-sort="1350">약 1,350위</td>
+              <td class="name">네오팜</td>
+              <td class="mcap">5,000억원</td>
+              <td><span class="badge">필수소비재</span></td>
+              <td class="theme">민감피부용 화장품 · 닥터지</td>
+              <td class="catalyst">핵심 브랜드 &#x27;아토팜&#x27;과 &#x27;제로이드&#x27;의 국내 병의원 및 유통 채널 점유율 확대와 해외 수출 다변화가 진행 중입니다.</td>
+            </tr>
+            
+            <tr data-theme="금융·지주사">
+              <td class="rank" data-sort="1380">약 1,380위</td>
               <td class="name">에이플러스에셋</td>
               <td class="mcap">1,500억원</td>
               <td><span class="badge">금융</span></td>
-              <td class="theme">GA(법인보험대리점) · 종합 금융</td>
-              <td class="catalyst">안정적인 설계사 조직 확충과 고마진 상품 판매 비중 확대에 힘입어 견조한 이익 성장이 지속되고 있습니다.</td>
+              <td class="theme">GA(법인보험대리점) · 플랫폼</td>
+              <td class="catalyst">안정적인 설계사 조직 확대와 종합 자산관리 플랫폼 전략을 통해 영업 이익이 점진적으로 우상향하고 있습니다.</td>
             </tr>
             
-            <tr data-theme="바이오·의료기기">
-              <td class="rank" data-sort="1150">약 1,150위</td>
-              <td class="name">프로티나</td>
-              <td class="mcap">2,100억원</td>
-              <td><span class="badge">헬스케어</span></td>
-              <td class="theme">단백질 분석 · 동반진단</td>
-              <td class="catalyst">독자적인 단백질 상호작용 분석 플랫폼 기술을 바탕으로 글로벌 제약사들과의 공동 연구 및 기술 이전 기대감이 부각되고 있습니다.</td>
-            </tr>
-            
-            <tr data-theme="금융·지주">
-              <td class="rank" data-sort="1250">약 1250위</td>
-              <td class="name">DB</td>
-              <td class="mcap">1.0조원</td>
-              <td><span class="badge">금융</span></td>
-              <td class="theme">IT 서비스 · 브랜드 지주</td>
-              <td class="catalyst">그룹 계열사 IT 인프라 수주 증가 및 탄탄한 재무 구조를 바탕으로 한 안정적인 현금 흐름.</td>
-            </tr>
-            
-            <tr data-theme="B2B·자동화·물류">
-              <td class="rank" data-sort="1250">약 1250위</td>
-              <td class="name">팜텍코리아</td>
-              <td class="mcap">1,200억원</td>
+            <tr data-theme="항공·물류">
+              <td class="rank" data-sort="1410">약 1410위</td>
+              <td class="name">유수홀딩스</td>
+              <td class="mcap">7,900억원</td>
               <td><span class="badge">산업재</span></td>
-              <td class="theme">반도체 장비 · 자동화 공정</td>
-              <td class="catalyst">반도체 및 디스플레이 공정 자동화 장비 수주 다변화로 안정적인 매출처를 확보하고 있습니다.</td>
+              <td class="theme">물류 IT · 지주사</td>
+              <td class="catalyst">해운 및 물류 IT 서비스 부문의 꾸준한 수주와 자회사 실적 개선.</td>
             </tr>
             
-            <tr data-theme="사이버보안">
-              <td class="rank" data-sort="1300">약 1300위</td>
-              <td class="name">엑스게이트</td>
-              <td class="mcap">1,100억원</td>
-              <td><span class="badge">IT</span></td>
-              <td class="theme">VPN · 방화벽 보안 솔루션</td>
-              <td class="catalyst">재택근무 및 클라우드 환경 확대에 따른 가상사설망(VPN)과 네트워크 방화벽 공공 조달 수요가 견조합니다.</td>
-            </tr>
-            
-            <tr data-theme="바이오·의료기기">
-              <td class="rank" data-sort="1400">약 1400위</td>
-              <td class="name">삼진제약</td>
-              <td class="mcap">7,800억원</td>
-              <td><span class="badge">헬스케어</span></td>
-              <td class="theme">전문의약품 · 의약품 제조</td>
-              <td class="catalyst">오송공장 신규 라인 가동을 통한 생산 능력(CAPA) 확대 및 개량신약 파이프라인 상용화 추진.</td>
-            </tr>
-            
-            <tr data-theme="바이오·의료기기">
+            <tr data-theme="금융·지주사">
               <td class="rank" data-sort="1420">약 1,420위</td>
-              <td class="name">바이오비쥬</td>
-              <td class="mcap">1,400억원</td>
-              <td><span class="badge">헬스케어</span></td>
-              <td class="theme">미용성형 · 필러</td>
-              <td class="catalyst">주력 제품인 히알루론산(HA) 필러의 해외 수출 다변화와 생산 능력 확대를 통한 실적 성장세가 지속되고 있습니다.</td>
+              <td class="name">미래에셋생명</td>
+              <td class="mcap">4,700억원</td>
+              <td><span class="badge">금융</span></td>
+              <td class="theme">생명보험 · 변액보험</td>
+              <td class="catalyst">IFRS17 도입 이후 변액보험 중심의 안정적인 보험손익 시현과 함께 적극적인 주주환원 정책 검토 기대감이 있습니다.</td>
             </tr>
             
             <tr data-theme="반도체·소부장">
-              <td class="rank" data-sort="1450">약 1450위</td>
-              <td class="name">케이에이치엔텍</td>
-              <td class="mcap">1,100억원</td>
-              <td><span class="badge">IT</span></td>
-              <td class="theme">반도체 장비</td>
-              <td class="catalyst">반도체 공정 장비 국산화 수혜와 주요 고객사 투자 재개에 따른 수주 확대 기대감이 반영되고 있습니다.</td>
+              <td class="rank" data-sort="1420">약 1,420위</td>
+              <td class="name">팜텍코리아</td>
+              <td class="mcap">1,400억원</td>
+              <td><span class="badge">산업재</span></td>
+              <td class="theme">제약·바이오 자동화 설비</td>
+              <td class="catalyst">글로벌 제약사들의 생산 자동화 설비 투자 확대에 따라 수주 잔량이 사상 최대치를 기록하고 있습니다.</td>
             </tr>
             
-            <tr data-theme="철강·소재">
-              <td class="rank" data-sort="1550">약 1550위</td>
-              <td class="name">KISCO홀딩스</td>
-              <td class="mcap">6,500억원</td>
+            <tr data-theme="바이오·헬스케어">
+              <td class="rank" data-sort="1450">약 1,450위</td>
+              <td class="name">바이오비쥬</td>
+              <td class="mcap">1,300억원</td>
+              <td><span class="badge">헬스케어</span></td>
+              <td class="theme">메디컬 에스테틱 · 히알루론산 필러</td>
+              <td class="catalyst">글로벌 미용 의료기기 및 필러 수요 증가에 힘입어 해외 수출 국가 다변화가 가속화되고 있습니다. 주력 제품의 생산 능력(CAPA) 확대로 인한 실적 성장세가 부각되고 있습니다.</td>
+            </tr>
+            
+            <tr data-theme="화장품·K뷰티">
+              <td class="rank" data-sort="1500">약 1500위</td>
+              <td class="name">한국화장품제조</td>
+              <td class="mcap">7,100억원</td>
+              <td><span class="badge">임의소비재</span></td>
+              <td class="theme">화장품 ODM/OEM</td>
+              <td class="catalyst">국내외 인디브랜드 화장품 인기에 따른 수주 물량 급증.</td>
+            </tr>
+            
+            <tr data-theme="엔터·콘텐츠">
+              <td class="rank" data-sort="1500">약 1,500위</td>
+              <td class="name">KT나스미디어</td>
+              <td class="mcap">4,300억원</td>
+              <td><span class="badge">커뮤니케이션</span></td>
+              <td class="theme">디지털 광고 · 미디어렙</td>
+              <td class="catalyst">KT 그룹의 미디어 밸류체인과 연계된 디지털 광고 집행 증가 및 스마트 TV 등 커넥티드 TV 광고 시장 성장 수혜가 예상됩니다.</td>
+            </tr>
+            
+            <tr data-theme="반도체·소부장">
+              <td class="rank" data-sort="1600">약 1,600위</td>
+              <td class="name">원익테크놀로지</td>
+              <td class="mcap">3,900억원</td>
+              <td><span class="badge">IT</span></td>
+              <td class="theme">반도체 장비 · 가스공급장치</td>
+              <td class="catalyst">반도체 전공정 핵심 장비 및 가스 공급 장치(CCSS)의 글로벌 고객사 납품 확대로 전방 산업 투자 회복의 수혜를 받고 있습니다.</td>
+            </tr>
+            
+            <tr data-theme="소재·에너지">
+              <td class="rank" data-sort="1620">약 1620위</td>
+              <td class="name">태양금속</td>
+              <td class="mcap">6,200억원</td>
               <td><span class="badge">소재</span></td>
-              <td class="theme">철강 지주사 · 가치주</td>
-              <td class="catalyst">풍부한 현금성 자산과 자회사 한국철강의 실적 안정성을 기반으로 한 저평가 매력 및 주주환원 정책.</td>
+              <td class="theme">자동차 부품 · 볼트</td>
+              <td class="catalyst">전기차 및 내연기관용 고강도 단조 부품 공급 확대 모멘텀.</td>
             </tr>
             
-            <tr data-theme="클라우드·IT서비스">
-              <td class="rank" data-sort="1650">약 1650위</td>
-              <td class="name">원스테크넷</td>
-              <td class="mcap">900억원</td>
-              <td><span class="badge">IT</span></td>
-              <td class="theme">IT 인프라 · 네트워크</td>
-              <td class="catalyst">기업들의 디지털 전환 투자 확대에 따른 네트워크 장비 공급 및 IT 인프라 구축 수요가 증가하고 있습니다.</td>
-            </tr>
-            
-            <tr data-theme="항공·물류·운송">
-              <td class="rank" data-sort="1700">약 1700위</td>
+            <tr data-theme="항공·물류">
+              <td class="rank" data-sort="1750">약 1750위</td>
               <td class="name">한국공항</td>
               <td class="mcap">5,400억원</td>
               <td><span class="badge">산업재</span></td>
-              <td class="theme">지상조급 · 항공 화물업</td>
-              <td class="catalyst">인천공항 및 주요 공항의 여객기 운항 편수 회복에 따른 지상조급 서비스 매출 증가.</td>
+              <td class="theme">지상조업 · 항공지원</td>
+              <td class="catalyst">대한항공 등 주요 항공사의 운항 편수 증가에 따른 지상조업 및 급유 수혜.</td>
             </tr>
             
-            <tr data-theme="화장품·유통">
-              <td class="rank" data-sort="1850">약 1850위</td>
-              <td class="name">한국화장품제조</td>
-              <td class="mcap">4,500억원</td>
-              <td><span class="badge">임의소비재</span></td>
-              <td class="theme">OEM/ODM · K-뷰티</td>
-              <td class="catalyst">글로벌 인디 화장품 브랜드들의 수주 급증에 따른 OEM/ODM 부문 실적 서프라이즈 지속.</td>
-            </tr>
-            
-            <tr data-theme="해운·물류">
-              <td class="rank" data-sort="2000">약 2000위</td>
-              <td class="name">유수홀딩스</td>
-              <td class="mcap">3,800억원</td>
-              <td><span class="badge">산업재</span></td>
-              <td class="theme">물류 IT · 지주사</td>
-              <td class="catalyst">자회사 싸이버로지텍의 해운 물류 솔루션 글로벌 수요 증가와 안정적인 배당 수익.</td>
-            </tr>
-            
-            <tr data-theme="자동차·부품">
-              <td class="rank" data-sort="2150">약 2150위</td>
-              <td class="name">태양금속</td>
-              <td class="mcap">3,200억원</td>
-              <td><span class="badge">소재</span></td>
-              <td class="theme">자동차 냉간단조 부품</td>
-              <td class="catalyst">주요 완성차 업체의 친환경 전기차 모델용 정밀 부품 공급 물량 확대.</td>
-            </tr>
-            
-            <tr data-theme="유통·식음료">
-              <td class="rank" data-sort="2300">약 2300위</td>
+            <tr data-theme="식음료·유통">
+              <td class="rank" data-sort="1880">약 1880위</td>
               <td class="name">사조씨푸드</td>
-              <td class="mcap">2,700억원</td>
+              <td class="mcap">4,600억원</td>
               <td><span class="badge">필수소비재</span></td>
-              <td class="theme">수산물 가공 · 참치 유통</td>
-              <td class="catalyst">글로벌 참치 어가 가격 안정화 및 수산물 가공품 수출 다변화를 통한 수익성 방어.</td>
+              <td class="theme">수산 · 식품</td>
+              <td class="catalyst">참치 가공 및 유통 사업의 안정적 포트폴리오와 가격 경쟁력 유지.</td>
             </tr>
             
-            <tr data-theme="화학·소재">
-              <td class="rank" data-sort="2450">약 2450위</td>
+            <tr data-theme="소재·에너지">
+              <td class="rank" data-sort="2010">약 2010위</td>
               <td class="name">진양산업</td>
-              <td class="mcap">2,300억원</td>
+              <td class="mcap">3,900억원</td>
               <td><span class="badge">소재</span></td>
-              <td class="theme">폴리우레탄폼 · 연질폼</td>
-              <td class="catalyst">자동차 시트 및 가구용 내장재로 쓰이는 폴리우레탄폼 수요의 안정적 유지.</td>
+              <td class="theme">합성수지 · 폴리우레탄</td>
+              <td class="catalyst">자동차 및 가구용 연질우레탄폼 수요 회복에 따른 실적 방어.</td>
             </tr>
             
-            <tr data-theme="바이오·의료기기">
-              <td class="rank" data-sort="2600">약 2600위</td>
+            <tr data-theme="바이오·헬스케어">
+              <td class="rank" data-sort="2150">약 2150위</td>
               <td class="name">신일제약</td>
-              <td class="mcap">1,900억원</td>
+              <td class="mcap">3,300억원</td>
               <td><span class="badge">헬스케어</span></td>
-              <td class="theme">일반의약품 · 헬스케어</td>
-              <td class="catalyst">계절성 질환 의약품 및 건강기능식품 판매 호조에 따른 틈새시장 공략.</td>
+              <td class="theme">제약 · 일반의약품</td>
+              <td class="catalyst">OTC(일반의약품) 브랜드 인지도 기반의 안정적인 국내 약국 유통망 확보.</td>
             </tr>
             
-            <tr data-theme="제지·포장">
-              <td class="rank" data-sort="2750">약 2750위</td>
+            <tr data-theme="소재·에너지">
+              <td class="rank" data-sort="2300">약 2300위</td>
               <td class="name">대림제지</td>
-              <td class="mcap">1,600억원</td>
+              <td class="mcap">2,800억원</td>
               <td><span class="badge">소재</span></td>
-              <td class="theme">골판지 · 골판지상자</td>
-              <td class="catalyst">택배 및 이커머스 포장재 수요에 연동된 골판지 원단 판매 가격의 안정세.</td>
+              <td class="theme">골판지 · 포장재</td>
+              <td class="catalyst">택배 물동량 증가에 연동된 골판지 원단 및 상자 수요 증가.</td>
             </tr>
             
           </tbody>
