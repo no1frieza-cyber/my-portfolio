@@ -34,7 +34,7 @@
   .sec-title { font-size: 15px; font-weight: 800; color: #1e293b; margin: 0 0 14px; }
 
   .theme-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px 20px; }
-  .theme-item { display: flex; flex-direction: column; gap: 6px; }
+  .theme-item { display: flex; flex-direction: column; gap: 6px; cursor: pointer; padding: 8px 10px; border-radius: 10px; border: 1.5px solid transparent; transition: all 0.15s; } .theme-item:hover { background: #f8fafc; border-color: #cbd5e1; } .theme-item.selected { background: #eff6ff; border-color: #2563eb; } .theme-item.dimmed { opacity: 0.45; } .theme-reset-btn { margin-left: 8px; border: 1px solid #cbd5e1; background: #f8fafc; color: #334155; padding: 3px 10px; border-radius: 8px; font-size: 12px; font-weight: 700; cursor: pointer; display: none; } .theme-reset-btn.show { display: inline-block; }
   .theme-row { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; font-size: 13.5px; }
   .theme-name { font-weight: 700; color: #0f172a; }
   .theme-stat { font-size: 12.5px; color: #475569; white-space: nowrap; }
@@ -1587,12 +1587,7 @@ document.addEventListener("DOMContentLoaded", () => {
     chartsSec.style.display = tabName === "charts" ? "block" : "none";
   }
 
-  function applyFilter(f) {
-    filterBtns.forEach((b) => b.classList.toggle("active", b.dataset.filter === f));
-    const match = (g) => (f === "ALL") || (f === "SA" && (g === "S" || g === "A")) || (f === g);
-    tableRows.forEach((tr) => { tr.style.display = match(tr.dataset.grade) ? "" : "none"; });
-    chartCards.forEach((card) => { card.style.display = match(card.dataset.grade) ? "block" : "none"; });
-  }
+  let currentGrade='ALL',activeTheme=null;const themeItems=document.querySelectorAll('.theme-item');const thHead=document.querySelector('#tab-summary .sec-title');let tReset=null;if(thHead){tReset=document.createElement('button');tReset.type='button';tReset.className='theme-reset-btn';tReset.textContent='✕ 테마 전체 보기';thHead.appendChild(tReset);tReset.addEventListener('click',()=>{activeTheme=null;renderFilters();});}function renderFilters(){filterBtns.forEach(b=>b.classList.toggle('active',b.dataset.filter===currentGrade));themeItems.forEach(el=>{const t=(el.querySelector('.theme-name')?.textContent||'').trim();el.classList.toggle('selected',activeTheme===t);el.classList.toggle('dimmed',Boolean(activeTheme&&activeTheme!==t));});if(tReset)tReset.classList.toggle('show',Boolean(activeTheme));const mg=g=>currentGrade==='ALL'||(currentGrade==='SA'&&(g==='S'||g==='A'))||currentGrade===g;const mt=el=>!activeTheme||((el.querySelector('.theme-pill')?.textContent||'').trim()===activeTheme);tableRows.forEach(tr=>{tr.style.display=(mg(tr.dataset.grade)&&mt(tr))?'':'none';});chartCards.forEach(c=>{c.style.display=(mg(c.dataset.grade)&&mt(c))?'block':'none';});}function applyFilter(f){currentGrade=f;renderFilters();}themeItems.forEach(el=>{el.title='클릭하면 해당 테마만 필터링';el.addEventListener('click',()=>{const t=(el.querySelector('.theme-name')?.textContent||'').trim();activeTheme=(activeTheme===t)?null:t;renderFilters();});});
 
   tabBtns.forEach((btn) => btn.addEventListener("click", () => switchTab(btn.dataset.tab)));
   filterBtns.forEach((btn) => btn.addEventListener("click", () => applyFilter(btn.dataset.filter)));
